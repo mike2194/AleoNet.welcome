@@ -44,26 +44,7 @@ By running a client node, you contribute to the decentralization and robustness 
 
 ## How to get the ledger data
 
-### Option 1 –  Sync entire folder with `gcloud cp`
-
-Blind copy – copies everything, even if already present. Requires Google Cloud SDK
-
-- **Mainnet**  
-  ```sh
-  gcloud storage cp -r gs://snarkos-mainnet/uncompressed/ledger-0 {local-ledger-path}
-  ```
-- **Testnet**  
-  ```sh
-  gcloud storage cp -r gs://snarkos-testnet/uncompressed/ledger-1 {local-ledger-path}
-  ```
-- **Canary**  
-  ```sh
-  gcloud storage cp -r gs://snarkos-canary/uncompressed/ledger-2 {local-ledger-path}
-  ```
-
----
-
-### Option 2 – Sync only missing or updated files with `gcloud rsync`
+### Option 1 – Sync entire folder (or only missing/updated files) with `gcloud rsync`
 
 Smart sync – only copies changes, optionally deletes outdated files. Requires Google Cloud SDK
 
@@ -87,7 +68,7 @@ Smart sync – only copies changes, optionally deletes outdated files. Requires 
 
 ---
 
-### Option 3 – Download the entire ledger from scratch with `wget`
+### Option 2 – Download the entire ledger from scratch with `wget`
 
 - **Mainnet**  
   ```sh
@@ -104,7 +85,7 @@ Smart sync – only copies changes, optionally deletes outdated files. Requires 
 
 ---
 
-### Option 4 –  Download the entire ledger with `aria2` (multi-connection, parallel download)
+### Option 3 –  Download the entire ledger with `aria2` (multi-connection, parallel download)
 
 Install first: `sudo apt install -y aria2` on Ubuntu, `brew install aria2` on macOS
 
