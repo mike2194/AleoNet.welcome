@@ -6,7 +6,7 @@ sidebar_label: Ledger Snapshots
 
 Downloading a ledger snapshot lets you bootstrap any node type (client, prover, or validator) without syncing from genesis. Choose the option that best fits your setup.
 
-## Option 1 – Sync only missing or updated files with `gcloud rsync`
+## Option 1 – Sync only missing or updated files with `gcloud rsync` (RECOMMENDED)
 
 Smart sync – only copies changes, optionally deletes outdated files. Requires Google Cloud SDK.
 
